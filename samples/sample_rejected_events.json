@@ -1,0 +1,42 @@
+[
+  {
+    "event_id": "518b47f2-b817-49f4-a5cc-256d2db930c2",
+    "reason": "unparseable timestamp: 'not-a-timestamp'",
+    "stage": "validation"
+  },
+  {
+    "event_id": "925f2a5d-5269-4016-8e26-91c4b8039102",
+    "reason": "quantity must be a positive integer",
+    "stage": "validation"
+  },
+  {
+    "event_id": "dd52e00e-e119-47ec-9e8c-723a6ae7d856",
+    "reason": "transaction_value is not numeric: 'not-a-number'",
+    "stage": "validation"
+  },
+  {
+    "event_id": "8c639f7b-e384-450c-97cf-e2c93b040c93",
+    "reason": "quantity must be a positive integer",
+    "stage": "validation"
+  },
+  {
+    "event_id": "235ca5c4-ed98-4c1d-bf41-1f2b49482877",
+    "reason": "transaction_value is not numeric: 'not-a-number'",
+    "stage": "validation"
+  },
+  {
+    "event_id": "b19b78bb-f751-4a4b-9564-f18a40d01867",
+    "reason": "unparseable timestamp: 'not-a-timestamp'",
+    "stage": "validation"
+  },
+  {
+    "event_id": "be52f483-cd09-4887-abf3-95ae06cb4f9f",
+    "reason": "quantity must be a positive integer",
+    "stage": "validation"
+  },
+  {
+    "event_id": "71ceddbb-e569-44cc-a079-4e4d97047fce",
+    "reason": "quantity must be a positive integer",
+    "stage": "validation"
+  }
+]

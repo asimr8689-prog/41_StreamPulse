@@ -1,0 +1,9 @@
+pandas>=2.0
+pytest>=7.4
+ruff>=0.4
+
+# Optional -- only needed if you switch the broker backend to Kafka via
+# get_broker("kafka", ...) in streampulse/broker/kafka_broker.py. Not
+# installed or required for the default local-simulator backend, which is
+# what the CLI defaults to and what the test suite exercises.
+# kafka-python>=2.0.2

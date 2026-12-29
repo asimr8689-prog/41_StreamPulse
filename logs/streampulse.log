@@ -1,0 +1,10 @@
+2026-11-26 17:15:42,501 INFO __main__: produce starting: topic=retail-events count=6000 seed=42 malformed_rate=0.04 duplicate_rate=0.03
+2026-11-26 17:15:48,654 INFO __main__: produce finished: published=6000 topic=retail-events
+2026-11-26 17:15:48,719 INFO __main__: consume starting: topic=retail-events group=stream-processor batch_size=250 window_seconds=60
+2026-11-26 17:15:55,224 INFO __main__: consume finished: run_id=1 stats={'messages_polled': 6000, 'processed': 5592, 'duplicates': 184, 'rejected': 224, 'dead_lettered': 0, 'retried': 0}
+2026-11-26 17:15:55,288 INFO __main__: produce starting: topic=retail-events count=1200 seed=777 malformed_rate=0.03 duplicate_rate=0.02
+2026-11-26 17:15:57,064 INFO __main__: produce finished: published=1200 topic=retail-events
+2026-11-26 17:15:57,126 INFO __main__: consume starting: topic=retail-events group=stream-processor batch_size=250 window_seconds=60
+2026-11-26 17:15:58,437 INFO __main__: consume finished: run_id=2 stats={'messages_polled': 1200, 'processed': 1148, 'duplicates': 17, 'rejected': 35, 'dead_lettered': 0, 'retried': 0}
+2026-11-26 17:15:58,531 INFO __main__: consume starting: topic=retail-events group=stream-processor batch_size=100 window_seconds=60
+2026-11-26 17:15:58,537 INFO __main__: consume finished: run_id=3 stats={'messages_polled': 0, 'processed': 0, 'duplicates': 0, 'rejected': 0, 'dead_lettered': 0, 'retried': 0}
